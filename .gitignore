@@ -1,3 +1,5 @@
+launch.json
+tasks.json
 *.exe
 *.pdb
 *.ilk
