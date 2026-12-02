@@ -1,0 +1,5 @@
+*.exe
+*.pdb
+*.ilk
+2026/*/main
+input.txt
